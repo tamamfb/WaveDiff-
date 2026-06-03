@@ -3,6 +3,34 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# ── WaveDiff project-specific ────────────────────────────────────────────────
+# Dataset (200k+ images, jangan di-push)
+datasets/
+
+# Model checkpoints (bisa ratusan MB)
+checkpoints/
+
+# Generated outputs & training artifacts
+results/
+
+# Cached latents & preprocessed data
+data/
+
+# Temporary FID folders
+_tmp_*/
+
+# Jupyter notebook output/checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# PyTorch model files
+*.pt
+*.pth
+*.ckpt
+
+# Large binary / cache
+*.bin
+*.safetensors
 # C extensions
 *.so
 
